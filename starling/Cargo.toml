@@ -1,0 +1,8 @@
+[package]
+name = "mod-appleskin"
+version = "0.1.3"
+edition = "2024"
+publish = false
+
+[dependencies]
+sunrise-mod-api = { path = ".sunrise/sdk/api/crates/sunrise-mod-api" }

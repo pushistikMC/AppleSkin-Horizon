@@ -2,6 +2,8 @@ This project is abandoned. I am no longer interested in it. You can do whatever 
 
 # AppleSkin (Horizon native mod)
 
+The Starling port and `.smod` packaging project are in [`starling/`](starling/).
+
 ![AppleSkin icon](icons/appleskin.png)
 
 **Port of AppleSkin for Horizon.** Based on [AppleSkin](https://github.com/squeek502/AppleSkin) by squeek502.
