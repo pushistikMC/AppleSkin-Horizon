@@ -1,0 +1,12 @@
+id = "appleskin"
+name = "AppleSkin"
+version = "0.1.3"
+description = "Food, saturation, exhaustion, and held-food previews on the HUD."
+authors = ["AppleSkin by squeek502", "AppleSkin-Horizon contributors"]
+credits = "Starling port based on AppleSkin by squeek502; licensed under MIT."
+api = "0.2"
+side = "client"
+
+[native]
+game = "26.3"
+sunrise = "7a34d592d5da792abe8a003eaab564f2711a83fb"

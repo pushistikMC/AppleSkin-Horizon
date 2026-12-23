@@ -1,0 +1,9 @@
+{
+  "appleskin.setting.saturation": "Saturation icons",
+  "appleskin.setting.exhaustion": "Exhaustion strip",
+  "appleskin.setting.preview": "Held food preview",
+  "appleskin.setting.animation": "Preview animation",
+  "appleskin.animation.fade": "Fade",
+  "appleskin.animation.pulse": "Pulse",
+  "appleskin.animation.both": "Fade + pulse"
+}
